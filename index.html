@@ -69,6 +69,9 @@ h3{font-size:19px;font-weight:600;line-height:1.35;color:var(--verde)}.passos li
 .cx ul{list-style:none;padding:0;margin:0 0 28px}.cx li{padding:5px 0 5px 28px;position:relative}.cx li:before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:700}
 .duv{padding:110px 0}.duv .c{max-width:800px}.duv h2 img{width:210px}
 details{border-bottom:1px solid var(--dourado);padding:20px 0}summary{cursor:pointer;font:600 18px/1.4 Poppins,sans-serif;color:var(--verde);list-style:none;display:flex;justify-content:space-between;gap:20px}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:24px;line-height:1;color:var(--terracota)}details[open] summary:after{content:"–"}details p{margin:12px 0 0}
+.cha{text-align:center;margin-top:40px}.cha p{font:600 26px/1.35 Poppins,sans-serif;color:var(--terracota);margin:0 0 20px}
+.fim{background:var(--terracota);color:#fff;text-align:center;padding:84px 0}.fim h2{font-size:34px;line-height:1.3;font-weight:600;max-width:640px;margin:0 auto 14px}.fim p{margin:0 0 28px}.cl{background:#fff;color:var(--verde)}.cl:hover{background:var(--creme)}
+.barra{display:none}
 footer{background:var(--choco);color:#F7F2EE;padding:44px 0;font-size:15px;text-align:center}footer a{color:var(--dourado)}footer p{margin:0 0 8px}
 @media(max-width:900px){
 .c{padding:0 22px}
@@ -80,6 +83,8 @@ footer{background:var(--choco);color:#F7F2EE;padding:44px 0;font-size:15px;text-
 .mos{grid-template-columns:1fr 1fr;grid-auto-rows:175px;gap:10px}.mos figcaption{font-size:14.5px;padding:40px 12px 11px}
 .dentro{padding:68px 0 76px}.leque img{width:46%!important}.leque img:nth-child(1){transform:rotate(-7deg) translateX(34%)}.leque img:nth-child(3){transform:rotate(7deg) translateX(-34%)}
 .lu{gap:0}.lu .f{min-height:480px}.lu .t{padding:54px 22px 60px}
+.cha p{font-size:22px}.fim{padding:60px 0}.fim h2{font-size:26px}footer{padding-bottom:120px}
+.barra{display:flex;position:fixed;inset:auto 0 0;z-index:9;align-items:center;justify-content:space-between;gap:14px;padding:10px 18px calc(10px + env(safe-area-inset-bottom));background:var(--creme);box-shadow:0 -6px 22px rgba(58,42,34,.22);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}.barra.on{transform:none;visibility:visible}.barra span{font-size:14px;line-height:1.3}.barra b{display:block;font:700 22px/1.1 Poppins,sans-serif;color:var(--verde)}.barra .bt{padding:15px 28px;font-size:17px}
 .cx{grid-template-columns:1fr;padding:34px 24px;gap:28px}.cx>img{width:200px;margin:auto}}
 </style>
 </head>
@@ -111,7 +116,7 @@ footer{background:var(--choco);color:#F7F2EE;padding:44px 0;font-size:15px;text-
 <li><img src="img/n4.png" alt="4"><div><h3>Alimente-se bem</h3><p>Ideias de café da manhã e das outras refeições.</p></div></li>
 <li><img src="img/n5.png" alt="5"><div><h3>Tenha um plano para a vontade</h3><p>O que ter em casa para quando ela aparecer.</p></div></li>
 <li><img src="img/n6.png" alt="6"><div><h3>Os chás para acalmar e focar</h3><p>Quais usar, como preparar e os cuidados.</p></div></li>
-</ol></div>
+</ol><p style="margin:26px 0 0"><a class="bt" data-compra href="#preco">Quero começar agora</a></p></div>
 </div></section>
 
 <section class="rec"><div class="c">
@@ -127,10 +132,11 @@ footer{background:var(--choco);color:#F7F2EE;padding:44px 0;font-size:15px;text-
 <figure class="w"><img src="img/cookies.jpg" alt="Cookies de limão e azeite" loading="lazy" style="object-position:50% 50%"><figcaption>Cookies de limão e azeite</figcaption></figure>
   </div>
   <p class="mais">E ainda: cheesecake de mirtilos, mousse de chocolate, bolo de cacau, bolo de banana e melado, crumble de frutas, doce de leite de coco e outras.</p>
+  <div class="cha"><p>Imperdível: 21 receitas por R$&nbsp;37</p><a class="bt" data-compra href="#preco">Quero as 21 receitas</a></div>
 </div></section>
 
 <section class="dentro"><div class="c">
-  <div><h2><img src="img/t-dentro.png" alt="Veja por dentro"></h2><p>Linguagem simples e muita informação útil: tipos de açúcar, adoçantes, glicação, exames e resistência à insulina.</p><p style="margin:0">No final, a bibliografia com os estudos consultados.</p></div>
+  <div><h2><img src="img/t-dentro.png" alt="Veja por dentro"></h2><p>Linguagem simples e muita informação útil: tipos de açúcar, adoçantes, glicação, exames e resistência à insulina.</p><p style="margin:0">No final, a bibliografia com os estudos consultados.</p><p style="margin:28px 0 0"><a class="bt" data-compra href="#preco">Quero o meu e-book</a></p></div>
   <div class="leque"><img src="img/pagina-19.jpg" alt="Página sobre adoçantes" loading="lazy"><img src="img/pagina-24.jpg" alt="Página com os passos 1 e 2" loading="lazy"><img src="img/pagina-33.jpg" alt="Página da receita de brownie de feijão-preto" loading="lazy"></div>
 </div></section>
 
@@ -141,14 +147,14 @@ footer{background:var(--choco);color:#F7F2EE;padding:44px 0;font-size:15px;text-
     <p>Fui criada comendo sobremesa. E eu não só comia: também preparava muitas receitas com leite condensado, creme de leite e merengue. Mas eu mudei, e foi o conhecimento que me fez mudar.</p>
     <p>Não deixei de comer sobremesa. Hoje os meus doces são feitos com as gorduras boas das oleaginosas, açúcar de coco, frutas secas e cacau.</p>
     <p><strong>Se eu consegui, sei que você também consegue.</strong></p>
-    <img class="ass" src="img/t-beijo.png" alt="Um beijo, Lu Oliveira"><p class="nota" style="margin:0">CRN-2 13862</p></div>
+    <img class="ass" src="img/t-beijo.png" alt="Um beijo, Lu Oliveira"><p class="nota" style="margin:0">CRN-2 13862</p><p style="margin:26px 0 0"><a class="bt" data-compra href="#preco">Eu também quero</a></p></div>
 </section>
 
 <section class="preco" id="preco"><div class="c"><div class="cx">
   <img src="img/pagina-1.jpg" alt="Capa do e-book" loading="lazy">
   <div><h2><img src="img/t-titulo.png" alt="Livre do Vício dos Doces"></h2><p style="margin:0">Preço de lançamento</p><p class="valor">R$ 37</p><p>à vista ou em até 12x de R$ 3,83 no cartão</p>
   <ul><li>E-book completo em PDF, para baixar</li><li>6 passos e 21 receitas</li><li>2ª edição, atualizada e enriquecida</li><li>7 dias para pedir o dinheiro de volta</li></ul>
-  <a class="bt" data-compra href="#preco">Quero o meu</a><p class="nota">Pagamento feito pela Hotmart.</p></div>
+  <a class="bt" data-compra href="#preco">Quero agora</a><p class="nota">Pagamento feito pela Hotmart.</p></div>
 </div></div></section>
 
 <section class="duv"><div class="c"><h2><img src="img/t-duvidas.png" alt="Dúvidas"></h2>
@@ -159,10 +165,15 @@ footer{background:var(--choco);color:#F7F2EE;padding:44px 0;font-size:15px;text-
   <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias depois da compra para pedir o reembolso pela Hotmart.</p></details>
 </div></section>
 
-<footer><div class="c"><p>Lu Oliveira, nutricionista e chef funcional · CRN-2 13862</p><p><a href="https://www.instagram.com/luoliveiranutricionista/">@luoliveiranutricionista</a> · <a href="https://www.luoliveiranutrichef.com.br">luoliveiranutrichef.com.br</a></p><p>Material educativo. Não substitui o acompanhamento individual.</p></div></footer>
+<section class="fim"><div class="c"><h2>Que tal começar o ano comendo doces do bem?</h2><p>6 passos e 21 receitas, sem glúten e sem lácteos, por R$&nbsp;37.</p><a class="bt cl" data-compra href="#preco">Quero agora</a></div></section>
+
+<footer><div class="c"><p>Lu Oliveira, nutricionista e chef funcional · <span style="white-space:nowrap">CRN-2 13862</span></p><p><a href="https://www.instagram.com/luoliveiranutricionista/">@luoliveiranutricionista</a> · <a href="https://www.luoliveiranutrichef.com.br">luoliveiranutrichef.com.br</a></p><p>Material educativo. Não substitui o acompanhamento individual.</p></div></footer>
+<div class="barra"><span><b>R$ 37</b> 21 receitas</span><a class="bt" data-compra href="#preco">Quero agora</a></div>
 <script>
 // Colar aqui o link de pagamento da Hotmart quando o produto for aprovado:
 const LINK_COMPRA = "https://pay.hotmart.com/L109301854X";
 if (LINK_COMPRA) document.querySelectorAll('[data-compra]').forEach(a => a.href = LINK_COMPRA);
+const barra = document.querySelector('.barra');
+new IntersectionObserver(([e]) => barra.classList.toggle('on', !e.isIntersecting)).observe(document.querySelector('.hero'));
 </script>
 </body></html>
