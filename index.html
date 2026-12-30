@@ -171,7 +171,22 @@ footer{background:var(--choco);color:#F7F2EE;padding:44px 0;font-size:15px;text-
 <div class="barra"><span><b>R$ 37</b> Só até 31/01</span><a class="bt" data-compra href="#preco">Quero agora</a></div>
 <script>
 // Colar aqui o link de pagamento da Hotmart quando o produto for aprovado:
-const LINK_COMPRA = "https://pay.hotmart.com/L109301854X";
+// Origem da visita: vai junto para a Hotmart (campo Origem da venda)
+const ORIGEM = (() => {
+  try {
+    const q = new URLSearchParams(location.search);
+    const dada = (q.get("origem") || q.get("utm_source") || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 30);
+    if (dada) return dada;
+    const r = document.referrer, u = navigator.userAgent;
+    if (/linktr\.ee/i.test(r)) return "linktree";
+    if (/luoliveiranutrichef/i.test(r)) return "site";
+    if (/instagram/i.test(r) || /Instagram/.test(u)) return "instagram";
+    if (/facebook|fb\./i.test(r)) return "facebook";
+    if (/google\./i.test(r)) return "google";
+    return r ? "outro" : "direto";
+  } catch (e) { return "direto"; }
+})();
+const LINK_COMPRA = "https://pay.hotmart.com/L109301854X?src=" + ORIGEM + "&sck=" + ORIGEM;
 if (LINK_COMPRA) document.querySelectorAll('[data-compra]').forEach(a => a.href = LINK_COMPRA);
 const barra = document.querySelector('.barra');
 new IntersectionObserver(([e]) => barra.classList.toggle('on', !e.isIntersecting)).observe(document.querySelector('.hero'));
